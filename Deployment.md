@@ -76,3 +76,7 @@ Progressive exposure deployment, also called ring-based deployment,
 Impact (also called blast radius) is evaluated through observation, testing, analysis of telemetry, and user feedback.
 
 In DevOps, rings are typically modeled as stages.
+![image](https://github.com/knowlesy/AZ400/assets/20459678/d4998d1b-c87c-47d2-aed6-ca640b3b5d62)
+By using post-deployment release gates that check a ring for health, you can define an automatic propagation to the next ring after everything is stable.
+
+When a ring isn't healthy, you can halt the deployment to the following rings to reduce the impact.
