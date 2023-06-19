@@ -32,11 +32,11 @@ Accidents happen because the person believes that:
 …or that the possibility of getting the intended outcome is worth whatever risk there is.
 
 So, what do we do to enable a "Just Culture"?
+
 	• Encourage learning by having these blameless Postmortems on outages and accidents.
 	• The goal is to understand **how **an accident could have happened, to better equip ourselves from it happening in the future.
 	• Gather details from multiple perspectives on failures, and don't punish people for making mistakes.
 	• Instead of punishing engineers, we give them the requisite authority to improve safety by providing detailed accounts of their contributions to failures.
-
 	• Enable and encourage people who make mistakes to educate the rest of the organization on how not to make them in the future.
 	• Accept that there's always a discretionary space where humans can decide to make actions or not and that the judgment of those decisions lies in hindsight.
 	• Accept that the [Hindsight Bias](http://en.wikipedia.org/wiki/Hindsight) will continue to cloud our assessment of past events and work hard to eliminate it.
