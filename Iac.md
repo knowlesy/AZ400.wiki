@@ -2,10 +2,10 @@
 ![image](https://github.com/knowlesy/AZ400/assets/20459678/a461dc38-36ed-481f-8a49-d972dfbc7d58)
 
 
-**Declarative **(functional). The declarative approach states what the final state should be. When run, the script or definition will initialize or configure the machine to have the finished state declared without defining how that final state should be achieved.
+**Declarative ** (functional). The declarative approach states what the final state should be. When run, the script or definition will initialize or configure the machine to have the finished state declared without defining how that final state should be achieved.
 
 
-**Imperative **(procedural). In the imperative approach, the script states the how for the final state of the machine by executing the steps to get to the finished state. It defines what the final state needs to be but also includes how to achieve that final state. It also can consist of coding concepts such as for, *if-then, loops, and matrices.
+**Imperative ** (procedural). In the imperative approach, the script states the how for the final state of the machine by executing the steps to get to the finished state. It defines what the final state needs to be but also includes how to achieve that final state. It also can consist of coding concepts such as for, *if-then, loops, and matrices.
 
 The declarative approach abstracts away the methodology of how a state is achieved. As such, it can be easier to read and understand what is being done.
 
