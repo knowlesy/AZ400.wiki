@@ -92,3 +92,14 @@ The following virtual machine images are provided by default:
 
 ![image](https://github.com/knowlesy/AZ400/assets/20459678/7a2ce695-4041-4d7c-b2bf-38ae8e370b19)
 
+When a newer version of the agent is only different in minor versions, it's automatically upgraded by Azure Pipelines.
+
+**This upgrade happens when one of the tasks requires a newer version of the agent.**
+
+If you run the agent interactively or a newer major version of the agent is available, you must manually upgrade the agents. Also, you can do it from the agent pools tab under your project collection or organization.
+
+
+
+* If you use a self-hosted agent, you can run incremental builds. For example, you define a CI build pipeline that doesn't clean the repo or do a clean build. Your builds will typically run faster.
+* You don't get these benefits when using a Microsoft-hosted agent. The agent is destroyed after the build or release pipeline is completed.
+* A Microsoft-hosted agent can take longer to start your build. While it often takes just a few seconds for your job to be assigned to a Microsoft-hosted agent, it can sometimes take several minutes for an agent to be allocated, depending on the load on our system.
