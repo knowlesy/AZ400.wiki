@@ -30,3 +30,4 @@ To use feature flags effectively, you need to externalize all the feature flags 
 This approach allows you to change feature flag states without modifying and redeploying the application itself.
 
 Azure App Configuration is designed to be a centralized repository for feature flags.
+![image](https://github.com/knowlesy/AZ400/assets/20459678/1909f700-2805-404c-b075-ec4fb920f664)
