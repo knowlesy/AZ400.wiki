@@ -1,17 +1,27 @@
 Check status of files in git repository
 
-git status
+`git status`
 
 Add all modified files to commit
 
-git add .
+`git add .`
 
 Confirm commit with a message
 
-git commit -m "updated readme file"
+`git commit -m "updated readme file"`
 
 Pull latest updates from remote repo
 
-git pull
+`git pull`
+
+Add submodule to current repo:
+
+`git submodule add https://github.com/<account>/<repo>`
+
+Initialize submodule in cloned repo
+
+`git submodule init`
+
+`git submodule update`
 
 Ref Acloud Guru https://app.pluralsight.com/library/courses/az-400-designing-implementing-microsoft-devops-solutions/exercise-files
