@@ -24,4 +24,11 @@ Initialize submodule in cloned repo
 
 `git submodule update`
 
+
+Git log 
+
+`git log`
+
+
+
 Ref Acloud Guru https://app.pluralsight.com/library/courses/az-400-designing-implementing-microsoft-devops-solutions/exercise-files
