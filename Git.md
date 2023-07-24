@@ -29,6 +29,6 @@ Git log
 
 `git log`
 
-
+`git log --oneline`
 
 Ref Acloud Guru https://app.pluralsight.com/library/courses/az-400-designing-implementing-microsoft-devops-solutions/exercise-files
