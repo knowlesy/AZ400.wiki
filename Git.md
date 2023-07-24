@@ -31,4 +31,12 @@ Git log
 
 `git log --oneline`
 
+Revert a commit 
+
+`git reset --hard XYZ`
+
+Push the reset commit up 
+
+`git push --force`
+
 Ref Acloud Guru https://app.pluralsight.com/library/courses/az-400-designing-implementing-microsoft-devops-solutions/exercise-files
