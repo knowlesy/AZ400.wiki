@@ -1,0 +1,1 @@
+https://github.com/linuxacademy/content-az400-DevOps-Engineer-Expert/tree/main/Design-and-implement-telemetry
