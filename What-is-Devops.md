@@ -111,3 +111,8 @@ To be successful, though, collaboration via communication should become part of 
 
 
 Personal access tokens are also helpful when establishing access to command-line tools, external tools, and tasks in build pipelines.
+
+
+Links
+
+* [What is Agile](https://learn.microsoft.com/en-us/devops/plan/what-is-agile)
