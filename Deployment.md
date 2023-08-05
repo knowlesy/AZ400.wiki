@@ -83,7 +83,9 @@ When a ring isn't healthy, you can halt the deployment to the following rings to
 
 
 Gates
+
 https://learn.microsoft.com/en-us/azure/devops/pipelines/release/approvals/gates?view=azure-devops
+
 * Incident management: Ensure certain criteria are met before proceeding with deployment. For example, ensure deployment occurs only if no priority zero bugs exist.
 * Seek approvals: Notify external users such as legal departments, auditors, or IT managers about a deployment by integrating with other services such as Microsoft Teams or Slack and wait for their approvals.
 * Quality validation: Query pipeline metrics such as pass rate or code coverage and deploy only if they are within a predefined threshold.
