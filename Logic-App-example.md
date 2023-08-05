@@ -1,1 +1,2 @@
 https://github.com/linuxacademy/content-az400-DevOps-Engineer-Expert/tree/main/Design-and-implement-telemetry
+https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-collector-api?tabs=powershell
