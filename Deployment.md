@@ -80,3 +80,13 @@ In DevOps, rings are typically modeled as stages.
 By using post-deployment release gates that check a ring for health, you can define an automatic propagation to the next ring after everything is stable.
 
 When a ring isn't healthy, you can halt the deployment to the following rings to reduce the impact.
+
+
+
+* Incident management: Ensure certain criteria are met before proceeding with deployment. For example, ensure deployment occurs only if no priority zero bugs exist.
+* Seek approvals: Notify external users such as legal departments, auditors, or IT managers about a deployment by integrating with other services such as Microsoft Teams or Slack and wait for their approvals.
+* Quality validation: Query pipeline metrics such as pass rate or code coverage and deploy only if they are within a predefined threshold.
+* Security scan: Perform security checks such as artifacts scanning, code signing, and policy checking. A deployment gate might initiate the scan and wait for it to complete, or just check for completion.
+* User experience relative to baseline: Using product telemetry, ensure the user experience hasn't regressed from the baseline state. The user experience metrics before the deployment could be used as baseline.
+* Change management: Wait for change management procedures in a system such as ServiceNow to complete before proceeding with deployment.
+* Infrastructure health: Execute monitoring and validate the infrastructure against compliance rules after deployment, or wait for healthy resource utilization and a positive security report.
