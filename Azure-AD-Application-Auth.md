@@ -1,0 +1,2 @@
+[Authenticate apps to Azure services by using service principals and managed identities for Azure resources](https://learn.microsoft.com/en-us/training/modules/authenticate-apps-with-managed-identities/)
+https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal
