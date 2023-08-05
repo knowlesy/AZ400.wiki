@@ -92,3 +92,6 @@ If your project has a long history (50,000 changesets or more), downloading the 
 **Also, if you are used to storing compiled binaries in your source repos, stop!**
 
 **Use Azure Artifacts or some other package management tool to store binaries for which you have source code.**
+
+
+* [Project Versions](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/comparison-git-tfvc?view=azure-devops)
