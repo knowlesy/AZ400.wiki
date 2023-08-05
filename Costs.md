@@ -1,0 +1,1 @@
+https://learn.microsoft.com/en-us/training/modules/plan-manage-azure-costs/6-manage-minimize-total-cost
