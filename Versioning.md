@@ -39,6 +39,8 @@ Azure Artifacts has the notion of promoting packages to views to indicate that a
 Release and Prerelease's two views might be sufficient, but you can create more views when you want finer-grained quality levels if necessary, such as alpha and beta.
 
 Pipeline example 
+
 ![image](https://github.com/knowlesy/AZ400/assets/20459678/68a38222-5171-4e67-8350-e66c9d606f43)
+
 More info
 https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/nuget?view=azure-devops&tabs=yaml#package-versioning
