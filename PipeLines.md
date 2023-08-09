@@ -115,3 +115,38 @@ Map script commands to Azure Pipelines tasks
 Now, you'll follow along as Mara maps commands from her script to Azure Pipelines tasks.
 
 To map each command, Mara refers to the [reference documentation](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference). The documentation categorizes tasks by function, like build or deploy.
+
+
+These elements are built-in variables that the system provides for use in your pipelines:
+
+* $(Build.DefinitionName) is the name of the build pipeline. For example, "SpaceGame-Web-CI."
+* $(Build.BuildId) is a numeric identifier for the completed build, like 115.
+* $(Build.BuildNumber) is the name of the completed build. You can configure the format, but by default, the build number includes the current date followed by the build number for that day. An example build number is "20190329.1."
+
+
+To reference your own variables, use the $() syntax 
+
+`variables:`
+  `buildConfiguration: 'Release'`
+  `wwwrootDir: 'Tailspin.SpaceGame.Web/wwwroot'`
+  `dotnetSdkVersion: '6.x'`
+
+
+Code referencing 
+
+`- script: './node_modules/.bin/node-sass $(wwwrootDir) --output $(wwwrootDir)'`
+  `displayName: 'Compile Sass assets'`
+
+
+A template lets you define common build tasks once and reuse those tasks multiple times.
+
+You'll call a template from the parent pipeline as a build step. You can pass parameters into a template from the parent pipeline.
+
+
+`- template: templates/build.yml`
+  `parameters:`
+    `buildConfiguration: 'Debug'`
+
+`- template: templates/build.yml`
+  `parameters:`
+    `buildConfiguration: 'Release'`
