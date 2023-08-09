@@ -103,3 +103,15 @@ If you run the agent interactively or a newer major version of the agent is avai
 * If you use a self-hosted agent, you can run incremental builds. For example, you define a CI build pipeline that doesn't clean the repo or do a clean build. Your builds will typically run faster.
 * You don't get these benefits when using a Microsoft-hosted agent. The agent is destroyed after the build or release pipeline is completed.
 * A Microsoft-hosted agent can take longer to start your build. While it often takes just a few seconds for your job to be assigned to a Microsoft-hosted agent, it can sometimes take several minutes for an agent to be allocated, depending on the load on our system.
+
+
+Mara's going to map the existing script commands to Azure Pipelines tasks. A Pipeline is created using a YAML file, which is a compact format that makes it easy to structure the kind of data that's in configuration files. Pipeline YAML files are typically maintained directly with your app's source code.
+
+Mara's used YAML previously to define similar build tasks and configurations. She also likes the idea of maintaining the build definition as code, just as she would any other part of her project.
+
+To define her build, Mara chooses to use Visual Studio Code to create a YAML file. In it, she enters all the Azure Pipelines tasks that she'll use to replace the existing script commands.
+
+Map script commands to Azure Pipelines tasks
+Now, you'll follow along as Mara maps commands from her script to Azure Pipelines tasks.
+
+To map each command, Mara refers to the [reference documentation](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference). The documentation categorizes tasks by function, like build or deploy.
