@@ -150,3 +150,10 @@ You'll call a template from the parent pipeline as a build step. You can pass pa
 `- template: templates/build.yml`
   `parameters:`
     `buildConfiguration: 'Release'`
+
+
+Multi Platform 
+
+![image](https://github.com/knowlesy/AZ400/assets/20459678/0de684eb-cc99-4f43-805d-e796af26501c)
+![image](https://github.com/knowlesy/AZ400/assets/20459678/12cd5efe-b896-4e75-90bc-88990877ecd3)
+
